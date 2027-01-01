@@ -58,7 +58,7 @@ RUN npm prune --omit=dev
 # release so the musl, libstdc++ and libgcc the binary was built for match.
 FROM node:24-alpine3.24 AS node-runtime
 
-FROM alpine:3.24 AS production
+FROM alpine:3.25 AS production
 
 # Build argument for version (passed from CI/CD)
 ARG APP_VERSION=1.0.0
